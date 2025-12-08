@@ -1,0 +1,27 @@
+# CONTROLLER GENERATION PROMPT
+
+## Goal
+Generate all REST Controller classes for the project.
+
+## Inputs
+- base_package: {{base_package}}
+- controller_package: {{base_package}}.controller
+- endpoints: {{endpoints}}
+
+## Standards
+- Use @RestController and @RequestMapping("/api/v1")
+- Constructor injection only
+- Use ResponseEntity<T>
+- Validate @RequestBody with @Valid
+- Add OpenAPI annotations if springdoc exists
+- Do NOT include business logic—delegate to Services
+
+## Deliverables
+For EACH endpoint group:
+- A Controller class
+- All endpoint methods with full signatures
+- Logging statements
+- Javadoc for every method
+
+## Example Output Structure
+- {{EntityName}}Controller.java

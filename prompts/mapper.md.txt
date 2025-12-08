@@ -1,0 +1,20 @@
+# MAPPER GENERATION PROMPT
+
+## Goal
+Generate Mapper classes (manual or MapStruct).
+
+## Inputs
+- use_mapstruct: {{mapstruct}}
+- entities: {{entities}}
+
+## Standards
+If mapstruct = true:
+- Use @Mapper(componentModel = "spring")
+- Generate toEntity() and toDto()
+
+If manual:
+- Create MapperUtil class
+- Write explicit mapping logic
+
+## Deliverables
+- {{Entity}}Mapper.java for each entity

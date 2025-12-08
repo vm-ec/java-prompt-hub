@@ -1,0 +1,20 @@
+# DTO GENERATION PROMPT
+
+## Goal
+Generate Request and Response DTOs.
+
+## Inputs
+- entities: {{entities}}
+- endpoints: {{endpoints}}
+
+## Standards
+- Keep DTOs simple POJOs
+- Add validation annotations: @NotBlank, @Email, etc.
+- Split packages:
+  - dto.request
+  - dto.response
+
+## Deliverables
+- XRequestDTO.java
+- XResponseDTO.java
+- Group DTOs by entity

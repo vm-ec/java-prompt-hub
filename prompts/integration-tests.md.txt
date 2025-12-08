@@ -1,0 +1,17 @@
+# INTEGRATION TESTS GENERATION PROMPT
+
+## Goal
+Create integration test skeletons for controllers.
+
+## Inputs
+- endpoints: {{endpoints}}
+- base_package: {{base_package}}
+
+## Standards
+- Use @SpringBootTest(webEnvironment = RANDOM_PORT)
+- Use MockMvc or TestRestTemplate
+- Include positive and negative test cases
+- Include sample payload JSON
+
+## Deliverables
+- Integration test class per controller

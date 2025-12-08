@@ -1,0 +1,20 @@
+# CONFIG GENERATION PROMPT
+
+## Goal
+Generate configuration files.
+
+## Inputs
+- persistence: {{persistence}}
+- auth: {{auth}}
+- base_package: {{base_package}}
+
+## Standards
+- Create application.yml
+- Create dev/prod profiles
+- For JWT/OAuth add SecurityConfig
+- For H2/Postgres configure datasource blocks
+
+## Deliverables
+- application.yml
+- application-dev.yml
+- SecurityConfig (if required)

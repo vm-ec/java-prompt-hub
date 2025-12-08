@@ -1,0 +1,17 @@
+# REPOSITORY GENERATION PROMPT
+
+## Goal
+Create Spring Data Repository interfaces.
+
+## Inputs
+- entities: {{entities}}
+- base_package: {{base_package}}
+
+## Standards
+- Use JpaRepository<Entity, ID>
+- Add derived queries
+- Add @Query JPQL queries when needed
+- Provide paging methods for list endpoints
+
+## Deliverables
+- {{Entity}}Repository.java for each entity

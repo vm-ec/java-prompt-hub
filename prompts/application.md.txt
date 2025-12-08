@@ -1,0 +1,22 @@
+# APPLICATION + POM GENERATION PROMPT
+
+## Goal
+Generate:
+- Spring Boot main class
+- pom.xml
+
+## Inputs
+- project_name: {{project_name}}
+- java_version: {{java_version}}
+- spring_boot_version: {{spring_boot_version}}
+- dependencies: inferred from project spec
+
+## Standards
+- Use Spring Boot starter dependencies only
+- Include lombok, mapstruct, springdoc if needed
+- Set project artifactId = project_name
+
+## Deliverables
+- pom.xml
+- {{ProjectName}}Application.java
+- README.md with run instructions
